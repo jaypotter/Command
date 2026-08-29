@@ -16,6 +16,7 @@
     "homepage": "https://github.com/jaypotter/Command",
     "minimum-stability": "stable",
     "require": {
-        "php": "^8.5.9"
+        "php": "^8.5.9",
+        "symfony/console": "^8.1.5"
     }
 }
